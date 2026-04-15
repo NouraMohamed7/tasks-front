@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: rgba(8, 8, 63, 0.925);
+}
+
+h1 {
+  color: hsl(36, 100%, 84%);
+  margin: 50px 0px 20px 20px;
+}
+.intro {
+  color: white;
+  margin: 10px 0px 20px 20px;
+}
+
+.destinations {
+  width: 97%;
+  margin: 20px;
+  background-color: rgba(69, 69, 214, 0.863);
+}
+
+.destination {
+  display: inline-block;
+  width: 49%;
+  margin: 5px;
+}
+
+.destination img {
+  display: inline-block;
+  width: 51%;
+  height: 230px;
+}
+
+.destination p {
+  display: inline-block;
+  width: 48%;
+  text-align: start;
+  font-size: 18px;
+}

@@ -1,0 +1,61 @@
+body {
+  background-color: #f2f2f2;
+}
+
+.container {
+  width: 95%;
+  margin: 0 20px !important;
+  padding: 20px;
+  height: 90vh;
+}
+
+.container-img,
+.container-form {
+  display: inline-block;
+  width: 45%;
+}
+.container-img img {
+  width: 100%;
+  height: 100%;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid red;
+}
+
+.container-form div {
+  margin: 30px 0;
+}
+
+input {
+  padding: 3px;
+}
+
+.container-form div .label {
+  margin: 0 30px 0 0;
+  display: inline-block;
+  width: 20%;
+}
+p {
+  margin: 0 0 10px 0;
+}
+
+.appointment-select {
+  display: inline-block;
+  width: 60%;
+}
+.appointment-select label {
+  display: inline-block;
+  width: 90%;
+  margin: 2px 0;
+}
+
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  cursor: pointer;
+}
