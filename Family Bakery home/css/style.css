@@ -1,0 +1,572 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --main-color: #a18c61;
+    --second-color: #2d2b2bd0;
+    --title-color: #303030;
+    --bg-color: #ffff;
+    --sec-bg: #f8f8f8;
+    --footer-bg: #3b3935;
+    --footer-bottom-bg: #2e2c2a;
+    --footer-text: #b0aba3;
+    --footer-title: #ffffff;
+}
+
+body {
+    font-family: "Alegreya", serif;
+    font-size: 17px;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--bg-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 5px 0;
+}
+
+nav .logo {
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    width: 40%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+nav ul li {
+    list-style-type: none;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+    transition: all 0.7s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul li:hover {
+    height: 100%;
+    border-bottom: 3px solid var(--main-color);
+    background-color: #a18c612f;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--title-color);
+    display: block;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+header {
+    width: 100%;
+    height: 90vh;
+    background-image: url("../images/welcome page.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    padding-bottom: 40px;
+}
+
+header h1 {
+    font-size: 80px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    color: var(--sec-bg);
+    width: 60%;
+    text-align: center;
+}
+
+header button {
+    padding: 18px 22px;
+    border-radius: 3px;
+    border: 2px solid var(--main-color);
+    background-color: var(--main-color);
+    color: #ffff;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.7s;
+}
+
+header .btn {
+    border: 2px solid #ffff;
+    background-color: transparent;
+}
+
+header button:hover {
+    background-color: #ffff;
+    color: var(--main-color);
+    border: 2px solid #ffff;
+}
+
+/* ===========================
+   LOADER ANIMATION
+=========================== */
+.loader {
+    width: 42px;
+    height: 50px;
+    position: relative;
+    margin-top: 20px;
+}
+
+.loader::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translate(-50%, 50%);
+    width: 10px;
+    height: 10px;
+    background: #FFF;
+    border-radius: 50%;
+    animation: bounce 1s ease-in infinite alternate;
+}
+
+.loader::after {
+    content: '';
+    left: 0;
+    top: 0;
+    position: absolute;
+    width: 40px;
+    height: 80px;
+    box-sizing: border-box;
+    border: 2px solid #fff;
+    border-radius: 50% 50% 50% 50% / 25% 25% 25% 25%;
+    animation: kick 1s ease-in infinite alternate;
+}
+
+@keyframes bounce {
+    0% { top: 0%; opacity: 1; }
+    100% { top: 75%; opacity: 0.2; }
+}
+
+@keyframes kick {
+    0%, 75% { height: 86px; }
+    100% { height: 78px; }
+}
+
+/* ===========================
+   SECTIONS (SHARED STYLES)
+=========================== */
+section {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 50px;
+}
+
+section .info-img {
+    width: 45%;
+}
+
+section div img {
+    width: 100%;
+    height: 100%;
+}
+
+section .info {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding: 40px 10px;
+}
+
+section h2 {
+    font-size: 40px;
+    color: var(--title-color);
+    font-weight: 500;
+}
+
+section p {
+    font-size: 17px;
+    color: var(--second-color);
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+/* ===========================
+   WHO WE ARE SECTION
+=========================== */
+.our-info .info ul {
+    color: var(--second-color);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    list-style-type: none;
+}
+
+/* ===========================
+   OUR LOCATION SECTION
+=========================== */
+.our-location {
+    width: 100%;
+    background-color: var(--sec-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* ===========================
+   OUR BAKING SECTION
+=========================== */
+.our-baking {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 50px;
+    background-color: var(--bg-color);
+    gap: 50px;
+}
+
+.our-baking .baking-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.our-baking .baking-header h2 {
+    font-size: 40px;
+    color: var(--title-color);
+    font-weight: 500;
+}
+
+.our-baking .baking-header p {
+    font-size: 17px;
+    color: var(--second-color);
+    font-weight: 500;
+}
+
+.our-baking .baking-cards {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.our-baking .baking-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.our-baking .baking-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.our-baking .baking-card h4 {
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--title-color);
+    letter-spacing: 0.5px;
+}
+
+.our-baking .baking-card p {
+    font-size: 16px;
+    color: var(--second-color);
+    line-height: 1.8;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+    width: 100%;
+    font-family: "Alegreya", serif;
+}
+
+.footer-top {
+    background-color: var(--footer-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 60px 50px;
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--footer-title);
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    color: var(--footer-text);
+    line-height: 1.8;
+}
+
+.footer-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    font-size: 14px;
+    color: var(--footer-text);
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.footer-col ul li a:hover {
+    color: var(--main-color);
+}
+
+.contact-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 14px;
+    color: var(--footer-text);
+    line-height: 1.7;
+}
+
+
+
+/* Footer Bottom */
+.footer-bottom {
+    background-color: var(--footer-bottom-bg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 50px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+
+.footer-logo-text {
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--footer-title);
+    letter-spacing: 1px;
+}
+
+.copyright {
+    font-size: 13px;
+    color: var(--footer-text);
+    letter-spacing: 0.5px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.social-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #555350;
+    color: var(--footer-title);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.social-btn:hover {
+    background-color: var(--main-color);
+}
+
+/* ===========================
+   MEDIA QUERIES - NAVBAR
+=========================== */
+@media (max-width: 1109px) {
+    nav .logo { width: 30%; }
+    nav ul { width: 55%; }
+    nav ul li a { font-size: 16px; }
+}
+
+@media (max-width: 768px) {
+    nav .logo { width: 30%; }
+    nav .logo img { width: 70%; object-fit: cover; }
+    nav ul { width: 60%; }
+    nav ul li a { font-size: 16px; }
+}
+
+@media (max-width: 699px) {
+    nav .logo { width: 100%; }
+    nav .logo img { width: 60%; object-fit: cover; }
+    nav ul { width: 100%; flex-direction: column; }
+    nav ul li a { font-size: 15px; }
+}
+
+@media (max-width: 450px) {
+    nav { flex-direction: column; }
+    nav .logo img { object-fit: cover; }
+}
+
+/* ===========================
+   MEDIA QUERIES - HEADER
+=========================== */
+@media (max-width: 699px) {
+    header h1 { font-size: 55px; }
+    header p { font-size: 16px; }
+    header button { padding: 15px 20px; font-size: 14px; }
+}
+
+@media (max-width: 450px) {
+    header h1 { font-size: 40px; }
+    header p { font-size: 14px; }
+    header button { padding: 12px 18px; font-size: 13px; }
+}
+
+/* ===========================
+   MEDIA QUERIES - SECTIONS
+=========================== */
+@media (max-width: 1109px) {
+    section { gap: 20px; }
+    section .info-img { width: 100%; height: 500px; }
+    section .info-img img { width: 100%; height: 100%; }
+    section .info { width: 100%; padding: 20px; }
+    section .info h2 { font-size: 25px; }
+    .info p { font-size: 16px; }
+    .info ul { gap: 15px; }
+    .info ul li { font-size: 16px; }
+}
+
+@media (max-width: 768px) {
+    section { flex-direction: column; gap: 30px; }
+    .our-location { flex-direction: column-reverse; height: auto; }
+    section .info-img { width: 100%; height: auto; }
+    section .info-img img { height: 300px; object-fit: cover; }
+    section .info { width: 100%; padding: 20px; }
+    section .info h2 { font-size: 30px; }
+}
+
+@media (max-width: 699px) {
+    section { flex-direction: column; gap: 30px; }
+    .our-location { flex-direction: column-reverse; height: auto; }
+    section .info-img { width: 100%; height: auto; }
+    section .info-img img { height: 260px; object-fit: cover; }
+    section .info { width: 100%; padding: 20px; }
+    section .info h2 { font-size: 30px; }
+}
+
+/* ===========================
+   MEDIA QUERIES - OUR BAKING
+=========================== */
+@media (max-width: 1109px) {
+    .our-baking { padding: 50px 30px; }
+    .our-baking .baking-card img { height: 230px; }
+}
+
+@media (max-width: 768px) {
+    .our-baking .baking-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .our-baking .baking-card {
+        width: 100%;
+        max-width: 500px;
+    }
+    .our-baking .baking-card img { height: 260px; }
+}
+
+@media (max-width: 450px) {
+    .our-baking { padding: 40px 20px; }
+    .our-baking .baking-header h2 { font-size: 28px; }
+    .our-baking .baking-card img { height: 220px; }
+}
+
+/* ===========================
+   MEDIA QUERIES - FOOTER
+=========================== */
+@media (max-width: 1109px) {
+    .footer-top { padding: 50px 30px; gap: 30px; }
+}
+
+@media (max-width: 768px) {
+    .footer-top {
+        flex-wrap: wrap;
+        padding: 40px 30px;
+        gap: 35px;
+    }
+    .footer-col {
+        flex: 1 1 calc(50% - 35px);
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 500px) {
+    .footer-top {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+    .footer-col {
+        width: 100%;
+        flex: none;
+    }
+    .footer-bottom { padding: 30px 20px; }
+    .footer-logo-text { font-size: 26px; }
+}
